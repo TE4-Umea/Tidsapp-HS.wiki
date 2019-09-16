@@ -1,10 +1,29 @@
 ## REST API Documentation
 
-`POST /api/checkin` [Examples](https://github.com/te4umea2019/Tidsapp-HS/wiki/checkin)
+`POST /api/checkin` 
 
-`POST /api/checkout` [Examples](https://github.com/te4umea2019/Tidsapp-HS/wiki/checkout)
+[Examples](https://github.com/te4umea2019/Tidsapp-HS/wiki/checkin)
 
-`POST /api/add`
+`POST /api/checkout` 
 
-`POST /api/add`
-`POST /api/add`
+[Examples](https://github.com/te4umea2019/Tidsapp-HS/wiki/checkout)
+
+`POST /api/add` 
+
+TODO EXAMPLES
+
+`DELETE /api/remove` 
+
+TODO EXAMPLES
+
+`GET /api/project` 
+
+TODO EXAMPLES
+
+`POST /api/check` 
+
+TODO EXAMPLES
+
+`DELETE /api/remove` 
+
+TODO EXAMPLES
