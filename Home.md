@@ -1,3 +1,5 @@
+## REST API Documentation
+
 `POST /api/checkin` [Examples](https://github.com/te4umea2019/Tidsapp-HS/wiki/checkin)
 
 
