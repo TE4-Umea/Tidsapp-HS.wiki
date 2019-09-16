@@ -6,7 +6,7 @@ Request
 ```javascript
 {
     "token": "CB23C3395153D2414CE7FF22F925776DBF72BF309",   /* Login token */
-    "project": "Time Rest"                                  /* Name of the project, can be empty */
+    "project": "Time Rest"            /* Name of the project, can be empty */
 }
 ```
 
