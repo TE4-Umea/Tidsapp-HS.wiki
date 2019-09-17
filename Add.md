@@ -5,8 +5,9 @@ Add user to project.
 Request
 ```javascript
 {
-    "token": "CB23C3395153D2414CE7FF22F925776DBF72BF309",   /* Login token */
-    "username": "Emil"               /* Username of the person to be added */
+    "token": "CB23C3395153D2414CE7FF22F925776DBF72BF309",        /* Login token */
+    "username": "Emil",                   /* Username of the person to be added */
+    "project": "time rest"  /* Name of the project where you want to add a user */
 }
 ```
 Response success
@@ -20,5 +21,5 @@ Response failure
 ```javascript
 {
     "success": false,
-    "reason": "Invalid token, invalid username"
+    "reason": "Invalid token, invalid username, invalid project"
 }
