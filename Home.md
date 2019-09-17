@@ -14,11 +14,11 @@
 
 `DELETE /api/remove` 
 
-TODO EXAMPLES
+[Examples](https://github.com/te4umea2019/Tidsapp-HS/wiki/remove)
 
 `GET /api/project` 
 
-TODO EXAMPLES
+[Examples](https://github.com/te4umea2019/Tidsapp-HS/wiki/project)
 
 `POST /api/check` 
 
