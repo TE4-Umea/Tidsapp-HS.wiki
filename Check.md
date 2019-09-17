@@ -11,9 +11,9 @@ Request
 Response success
 ```javascript
 {
-    "success": true,        /* If the action was successful */
-    "checked_in": true, false        /* True if the token was valid and user checked out, otherwise false */
-    "checked_out": true, false       /* True if the token was valid and user checked in, otherwise false  */
+    "success": true,            /* If the action was successful */
+    "checked_in": true, false   /* True if the token was valid and user checked out, otherwise false */
+    "checked_out": true, false  /* True if the token was valid and user checked in, otherwise false  */
 }
 ```
 Response failure
