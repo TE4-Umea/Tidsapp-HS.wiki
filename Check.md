@@ -1,6 +1,6 @@
-URL `POST /api/project`
+URL `POST /api/check`
 
-Get information about a specific project.
+Toggle checkin and checkout.
 
 Request
 ```javascript
