@@ -13,7 +13,7 @@ Request
 Response success
 ```javascript
 {
-    "success": true,        /* If the action was succesfull */
+    "success": true,        /* If the action was successful */
     "checked_in": true      /* If the user was checked in (otherwise checked out) */
 }
 ```
