@@ -24,10 +24,6 @@
 
 TODO EXAMPLES
 
-`DELETE /api/remove` 
-
-TODO EXAMPLES
-
 `POST /api/login` 
 
 TODO EXAMPLES
