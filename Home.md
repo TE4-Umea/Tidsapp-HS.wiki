@@ -22,7 +22,7 @@
 
 `POST /api/check` 
 
-TODO EXAMPLES
+[Examples](https://github.com/te4umea2019/Tidsapp-HS/wiki/check)
 
 `POST /api/login` 
 
