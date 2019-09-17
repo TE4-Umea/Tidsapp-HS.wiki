@@ -9,3 +9,16 @@ Request
     "username": "Emil"               /* Username of the person to be added */
 }
 ```
+Response success
+```javascript
+{
+    "success": true,        /* If the action was succesfull */
+    "user_added": true      /* If the username was valid and user was added */
+}
+```
+Response Failure
+```javascript
+{
+    "success": false,
+    "reason": "Invalid token, invalid username"
+}
