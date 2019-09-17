@@ -16,7 +16,7 @@ Response success
     "user_added": true      /* If the username was valid and user was added */
 }
 ```
-Response Failure
+Response failure
 ```javascript
 {
     "success": false,
