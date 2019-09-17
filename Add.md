@@ -13,7 +13,7 @@ Request
 Response success
 ```javascript
 {
-    "success": true,        /* If the action was succesfull */
+    "success": true,        /* If the action was successful */
     "user_added": true      /* If the username was valid and user was added */
 }
 ```
